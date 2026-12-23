@@ -7,7 +7,7 @@ name = "Misskey"
 description.en = "Microblogging platform"
 description.fr = "Platforme de Microblogging"
 
-version = "2026.11.1~ynh1"
+version = "2026.12.0~ynh1"
 
 maintainers = []
 
@@ -43,13 +43,13 @@ ram.runtime = "700M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/misskey-dev/misskey/archive/refs/tags/2026.11.1.tar.gz"
-    sha256 = "66a1eb8f952f073090fbb05335b234bdc1f874696c0e00dca337fe7c47a8a4d4"
+    url = "https://github.com/misskey-dev/misskey/archive/refs/tags/2026.12.0.tar.gz"
+    sha256 = "b29d990cd1534bfd45c92bee6cb80f689924bd9e9c4016e5347b398ca449a72e"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.sources.emojis]
-    url = "https://github.com/misskey-dev/emojis/archive/50a35aacccecadc973247fbb1c070256d7039a9d.tar.gz"
-    sha256 = "760d9ba8d5eb6a8f9b815f51605f5de0a85cb32d2632996d0c98674effc97134"
+    url = "https://github.com/misskey-dev/emojis/archive/27ce6a2f5de675c0b9fd644b5c8018738b0aa2d0.tar.gz"
+    sha256 = "566d093a7f5cec770ac44df21a9b9f72cf294b04c61a3a65e7c551ed75c61bee"
     autoupdate.upstream = "https://github.com/misskey-dev/emojis"
     autoupdate.strategy = "latest_github_commit"
 
