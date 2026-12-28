@@ -7,7 +7,7 @@ name = "Misskey"
 description.en = "Microblogging platform"
 description.fr = "Platforme de Microblogging"
 
-version = "2026.12.0~ynh1"
+version = "2026.12.1~ynh1"
 
 maintainers = []
 
@@ -43,8 +43,8 @@ ram.runtime = "700M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/misskey-dev/misskey/archive/refs/tags/2026.12.0.tar.gz"
-    sha256 = "b29d990cd1534bfd45c92bee6cb80f689924bd9e9c4016e5347b398ca449a72e"
+    url = "https://github.com/misskey-dev/misskey/archive/refs/tags/2026.12.1.tar.gz"
+    sha256 = "e631adf129ebf6bce198e45c7b5f7ffb8caff135733772da596f68b15be273d0"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.sources.emojis]
